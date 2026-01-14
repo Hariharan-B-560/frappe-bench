@@ -1,0 +1,19 @@
+# Frappe runtime
+env/
+logs/
+sites/*
+!sites/common_site_config.json
+
+# Apps are separate git repos
+apps/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node / build
+node_modules/
+
+# OS
+.DS_Store
+
