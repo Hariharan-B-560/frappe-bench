@@ -2337,3 +2337,31 @@ alter table `tabDocType` add column if not exists migration_hash varchar(140)
 ALTER TABLE `tabPrint Heading` DROP INDEX `print_heading`
 2026-01-07 12:32:09,670 WARNING database DDL Query made to DB:
 ALTER TABLE `tabPrint Heading` ADD UNIQUE INDEX IF NOT EXISTS print_heading (`print_heading`)
+2026-01-14 17:34:18,710 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` ADD COLUMN `custom_application_status` varchar(140)
+2026-01-14 17:34:18,744 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `upper_range` decimal(21,0) not null default 0, MODIFY `lower_range` decimal(21,0) not null default 0, MODIFY `applicant_rating` decimal(3,2)
+2026-01-14 17:34:18,854 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` ADD COLUMN `custom_mock_test_link` varchar(140)
+2026-01-14 17:34:18,891 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `applicant_rating` decimal(3,2), MODIFY `lower_range` decimal(21,0) not null default 0, MODIFY `upper_range` decimal(21,0) not null default 0
+2026-01-14 17:34:19,013 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` ADD COLUMN `custom_mock_test_score` int(11) not null default 0
+2026-01-14 17:34:19,046 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `applicant_rating` decimal(3,2), MODIFY `upper_range` decimal(21,0) not null default 0, MODIFY `lower_range` decimal(21,0) not null default 0
+2026-01-14 17:34:19,220 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` ADD COLUMN `custom_whatsapp_message_status` varchar(140)
+2026-01-14 17:34:19,254 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `applicant_rating` decimal(3,2), MODIFY `upper_range` decimal(21,0) not null default 0, MODIFY `lower_range` decimal(21,0) not null default 0
+2026-01-14 17:34:19,436 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` ADD COLUMN `custom_hr_remarks` text
+2026-01-14 17:34:19,474 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `lower_range` decimal(21,0) not null default 0, MODIFY `applicant_rating` decimal(3,2), MODIFY `upper_range` decimal(21,0) not null default 0
+2026-01-14 17:34:19,621 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `lower_range` decimal(21,0) not null default 0, MODIFY `applicant_rating` decimal(3,2), MODIFY `upper_range` decimal(21,0) not null default 0
+2026-01-14 17:36:56,547 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `upper_range` decimal(21,0) not null default 0, MODIFY `applicant_rating` decimal(3,2), MODIFY `lower_range` decimal(21,0) not null default 0
+2026-01-15 11:53:55,018 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` ADD COLUMN `application_status` varchar(140)
+2026-01-15 11:53:55,052 WARNING database DDL Query made to DB:
+ALTER TABLE `tabJob Applicant` MODIFY `lower_range` decimal(21,0) not null default 0, MODIFY `applicant_rating` decimal(3,2), MODIFY `upper_range` decimal(21,0) not null default 0
